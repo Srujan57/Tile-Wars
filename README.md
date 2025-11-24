@@ -18,18 +18,7 @@ Tile‑Wars is a Java-based strategy board game where two players compete to dom
 
 ## How to Run  
 1. Clone the repository:  
-   ```bash
    git clone https://github.com/Srujan57/Tile-Wars.git
-Navigate into the project folder:
-bash
-Copy code
-cd Tile-Wars
-Option 1 – Using Maven wrapper:
-bash
-Copy code
-./mvnw clean javafx:run   # Mac/Linux
-mvnw.cmd clean javafx:run # Windows
-
 2 – Using IntelliJ IDEA:
 Open IntelliJ IDEA → File → Open → select the project folder
 Run the HelloApplication class
